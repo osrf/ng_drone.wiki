@@ -10,7 +10,7 @@ This wiki offers a common entry point for multiple related projects that are imp
 * **ArduPilot Lua Scripting**: We are adding support in ArduPilot for Lua scripts to be run on the flight controller. These scripts can be provided by the user without recompiling the firmware and allows for easy addition of new features and behavior.
   * Resources:
     * [Documentation on trying the scripting features.](https://github.com/ArduPilot/ardupilot/tree/master/libraries/AP_Scripting)
-* **Universal Controller Vehicle Interface**
+* **Universal Controller Vehicle Interface:**
 This node will translate from the ROS-M (ROS 2.0) universal controller services messaging to/from MavLink.  Currently has basic teleoperation and status enabled.
   * Resources:
     * [Code]: )https://github.com/neyaMavlinkViS/mavlinkViS)
