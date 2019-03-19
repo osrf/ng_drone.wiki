@@ -7,6 +7,10 @@ This wiki offers a common entry point for multiple related projects that are imp
   * Resources:
     * [Try out the SITL simulation](https://github.com/osrf/px4sitl)
     * [Docker images](https://github.com/osrf/drone_demo)
+    * [Worlds for testing](https://github.com/osrf/uav_testing)
+      * Yosemite [Fly Through Video](https://youtu.be/FZIaZjFNcpk), [Drone Video](https://youtu.be/_fUMe5bQzVE)
+      * McMillan [Fly Through Video](https://youtu.be/cSlXUe8Hvfs)
+      * Sand Island [Fly Through Video](https://youtu.be/0Q9_3K4_wqw)
 * **ArduPilot Lua Scripting**: We are adding support in ArduPilot for Lua scripts to be run on the flight controller. These scripts can be provided by the user without recompiling the firmware and allows for easy addition of new features and behavior.
   * Resources:
     * [Documentation on trying the scripting features.](https://github.com/ArduPilot/ardupilot/tree/master/libraries/AP_Scripting)
